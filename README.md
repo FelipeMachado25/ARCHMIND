@@ -1,20 +1,34 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# ARCHMIND - Streamlit Version
 
-# Run and deploy your AI Studio app
+This is the Python/Streamlit version of ARCHMIND, designed to be run on **Streamlit Share** or locally.
 
-This contains everything you need to run your app locally.
+## How to run on Streamlit Share
 
-View your app in AI Studio: https://ai.studio/apps/282143ae-82d9-4af3-823b-8c4b0bef04ad
+1.  Push this repository to GitHub.
+2.  Go to [Streamlit Cloud](https://share.streamlit.io/).
+3.  Connect your GitHub repo.
+4.  In the "Secrets" section of your Streamlit app settings, add your Gemini API key:
+    ```toml
+    GEMINI_API_KEY = "your_api_key_here"
+    ```
+5.  Deploy!
 
-## Run Locally
+## Local Development
 
-**Prerequisites:**  Node.js
+1.  Install dependencies:
+    ```bash
+    pip install -r requirements.txt
+    ```
+2.  Create a `.env` file with your API key:
+    ```env
+    GEMINI_API_KEY=your_api_key_here
+    ```
+3.  Run the app:
+    ```bash
+    streamlit run app.py
+    ```
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Features
+- **Architectural Reasoning**: Uses Gemini 3.1 Pro to analyze briefs.
+- **Technical Dashboard**: Custom CSS for a professional architectural aesthetic.
+- **EU Normative Support**: Analyzes compliance with CTE/Eurocodes.

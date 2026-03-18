@@ -1,5 +1,5 @@
 {
-  "name": "ARCHMIND",
-  "description": "AI-native architectural design copilot for transforming briefs into structured architectural outputs.",
+  "name": "ARCHMIND (Streamlit)",
+  "description": "AI-native architectural design copilot built with Python and Streamlit, ready for Streamlit Share.",
   "requestFramePermissions": []
 }
